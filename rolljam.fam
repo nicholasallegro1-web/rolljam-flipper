@@ -1,0 +1,1 @@
+'App(appid="rolljam", name="RollJam", apptype=FlipperAppType.EXTERNAL, entry_point="rolljam_main", sources=["rolljam.c"], requires=["gui","subghz","notification"])' 
